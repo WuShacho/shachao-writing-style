@@ -1,0 +1,4 @@
+interface:
+  display_name: "社长写作风格"
+  short_description: "把真实素材蒸馏成具体、可执行、可复用的原创内容"
+  default_prompt: "使用 $shachao-writing-style，按平台、受众与已核验事实，写一篇有行动路径和边界的原创内容。"
