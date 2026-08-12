@@ -1,4 +1,4 @@
-# 社长写作风格
+# 社长写作风格 Skill
 
 一个面向个人创作者的通用写作技能。
 
@@ -148,17 +148,25 @@ AI 真的太强了！从此告别加班，几分钟搞定所有会议纪要！
 
 这个仓库没有运行时依赖，也不要求某个特定模型或 API。
 
-把以下内容放入你的智能体能够读取的技能目录、规则目录或项目 instructions 中：
+最简单的安装方式，是在支持安装 GitHub Skill 的 Agent 里直接复制下面这句话：
+
+```text
+帮我安装这个 Skill：https://github.com/WuShacho/shachao-writing-style-skill
+```
+
+安装完成后，建议新开一轮对话，再使用 `$shachao-writing-style` 或直接说“社长写作风格”。
+
+如果你的 Agent 暂不支持自动安装，再把以下内容放入它能读取的技能目录、规则目录或项目 instructions 中：
 
 - `SKILL.md`：核心工作流和使用边界；
 - `references/`：蒸馏、表达、选题和校验的详细规则。
 
 如果你的智能体支持按名称调用，可以使用 `shachao-writing-style`；如果支持 `$skill-name` 形式，则使用 `$shachao-writing-style`。不同智能体的目录名称和调用方式可能不同，但核心规则就是读取 `SKILL.md`。
 
-以 Git 方式安装时，可以把路径替换成你的智能体技能目录：
+手动以 Git 方式安装时，可以把路径替换成你的智能体技能目录：
 
 ```bash
-git clone https://github.com/WuShacho/shachao-writing-style.git /path/to/your-agent/skills/shachao-writing-style
+git clone https://github.com/WuShacho/shachao-writing-style-skill.git /path/to/your-agent/skills/shachao-writing-style
 ```
 
 仓库里的 `agents/openai.yaml` 只是给支持这类元数据的环境使用，不影响其他智能体读取和使用核心 Markdown 文件。
